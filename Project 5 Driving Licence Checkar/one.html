@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving Lincence Checkar</title>
+</head>
+<style>
+    .main {
+        border: 2px solid black;
+        border-radius: 5px;
+        height: 40vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Age {
+        width: 30vw;
+        padding: 7px;
+        text-align: center;
+        border-radius: 7px;
+    }
+
+    .subt {
+        width: 20vw;
+        padding: 7px;
+        text-align: center;
+        cursor: pointer;
+        margin-left: 65px;
+        background-color: rgb(19, 19, 19);
+        color: white;
+        border-radius: 15px;
+
+    }
+
+    body {
+        background-color: #414141;
+    }
+
+    .heading {
+        text-align: center;
+        font-size: 50px;
+        color: aliceblue;
+    }
+</style>
+
+<body>
+    <div class="parent">
+        <h2 class="heading">Driving Lincence Checkar</h2>
+    </div>
+
+    <div class="main">
+        <form>
+            <input type="text" class="Age" placeholder="Enter Your Age "><br><br>
+            <input type="button" value="Submit" class="subt">
+        </form><br>
+        <div class="result">
+
+        </div>
+    </div>
+
+</body>
+<script>
+    let Age = document.querySelector('.Age')
+
+    let Submit = document.querySelector('.subt')
+    let result = document.querySelector('.result')
+
+    Submit.addEventListener('click', (e) => {
+        e.preventDefault()
+        let userAge = parseInt(Age.value)
+        console.log('user age is', userAge);
+        CheckUserAge(userAge)
+    })
+
+    function CheckUserAge(age) {
+        if (age < 18 && age > 0) {
+            result.innerHTML = "Sorry to Inform You Are Not Eligibal To Make  Your Driving Licence"
+            result.style.backgroundColor = "red";
+            result.style.color = "white"
+            result.style.padding = "15px"
+            result.style.width = "90vw"
+            result.style.textAlign = 'center'
+            result.style.borderRadius = "10px"
+
+        }
+        else if (age > 110) {
+            result.innerHTML = "Please Enter Valid Age or Recheck the Age Number"
+            result.style.backgroundColor = "red";
+            result.style.color = "white"
+            result.style.padding = "15px"
+            result.style.width = "90vw"
+            result.style.textAlign = 'center'
+            result.style.borderRadius = "10px"
+
+        }
+        else if (age < 0) {
+            result.innerHTML = "Please Enter Valid Age"
+            result.style.backgroundColor = "red";
+            result.style.color = "white"
+            result.style.padding = "15px"
+            result.style.width = "90vw"
+            result.style.textAlign = 'center'
+            result.style.borderRadius = "10px"
+        }
+        else if (age > 69) {
+            result.innerHTML = " Ops You Get OverAged We Are Not Able To Give Your Driving Licence"
+            result.style.backgroundColor = "red";
+            result.style.color = "white"
+            result.style.padding = "15px"
+            result.style.width = "90vw"
+            result.style.textAlign = 'center'
+            result.style.borderRadius = "10px"
+        }
+        else if (isNaN(age)) {
+            result.innerHTML = "Please Enter Valid Age"
+            result.style.backgroundColor = "red";
+            result.style.color = "white"
+            result.style.padding = "15px"
+            result.style.width = "90vw"
+            result.style.textAlign = 'center'
+            result.style.borderRadius = "10px"
+
+        }
+        else if (age>18&&age<69){
+            result.innerHTML = "Congrts You Are Eligibal To  Get Your Driving Lincence "
+            result.style.backgroundColor = "green";
+            result.style.color = "black"
+            result.style.padding = "15px"
+            result.style.width = "90vw"
+            result.style.textAlign = 'center'
+            result.style.borderRadius = "10px"
+        }
+
+    }
+
+
+</script>
+
+</html>

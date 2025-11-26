@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Gussing Game</title>
+</head>
+<style>
+    body {
+        background-color: rgba(0, 0, 0, 0.917);
+    }
+
+    .main {
+        margin-top: 5px;
+        margin-left: 25px;
+        height: 60vh;
+        width: 80vw;
+        background-color: gray;
+        border-radius: 10px;
+        margin-top: 5px;
+    }
+
+    .form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #subt {
+        border-radius: 10px;
+        padding: 12px;
+        background-color: black;
+        color: whitesmoke;
+        padding-left: 25px;
+        padding-right: 25px;
+        cursor: pointer;
+    }
+
+    .result {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+</style>
+
+<body>
+    <h1 style="text-align: center; color: white; margin-top: 5px;">Number Guessing Game</h1>
+    <div class="main" >
+        <h4 style="text-align: center; color: whitesmoke;">Try and Guess a Random Number between 1 and 100</h4>
+        <h4 style="text-align: center; color: whitesmoke;">You have 10 Attempts to guess the right number</h4>
+
+        <div class="firstPart">
+            <form class="form">
+                <h1 style="text-align: center; color: white;">Guess a Number</h1><br>
+                <input type="text" id="guessField" class="guessField"><br>
+                <input type="submit" id="subt" value="Submit" class="guessSubmit">
+            </form>
+
+        </div>
+        <div class="result">
+            <p style="color: white;">Previous Guesses: <span class="guesss"></span> </p>
+            <p style="color: white;"> Guesses Remaining: <span class="remeningGuess">10</span> </p>
+            <p class="FinalResult " style="color: white; font-size: 30px;"> </p>
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+</body>
+<script src="/index.js"></script>
+
+</html>
